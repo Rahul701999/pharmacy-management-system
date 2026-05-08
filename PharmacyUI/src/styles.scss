@@ -1,0 +1,118 @@
+/* Angular Material Theme */
+@use '@angular/material' as mat;
+@include mat.core();
+
+$pharmacy-primary: mat.define-palette(mat.$indigo-palette);
+$pharmacy-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
+$pharmacy-warn: mat.define-palette(mat.$red-palette);
+
+$pharmacy-theme: mat.define-light-theme((
+  color: (
+    primary: $pharmacy-primary,
+    accent: $pharmacy-accent,
+    warn: $pharmacy-warn,
+  )
+));
+
+@include mat.all-component-themes($pharmacy-theme);
+
+/* Global Styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fafafa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+
+  &:hover {
+    background: #555;
+  }
+}
+
+/* Material Form Field Adjustments */
+mat-form-field {
+  width: 100%;
+}
+
+/* Material Card Adjustments */
+mat-card {
+  margin-bottom: 16px;
+}
+
+/* Material Table Adjustments */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  mat-toolbar {
+    font-size: 16px;
+  }
+
+  .mat-toolbar-row {
+    height: auto;
+    padding: 8px 16px;
+  }
+}
+
+/* Dialog spacing and scrollbar fix */
+.mat-mdc-dialog-container .mat-mdc-dialog-title + .mat-mdc-dialog-content {
+  padding-top: 5px !important;
+}
+
+.mat-mdc-dialog-container .mat-mdc-dialog-content {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.mat-mdc-dialog-container .mat-mdc-dialog-panel {
+  max-height: 95vh !important;
+}
+
+/* Dialog content spacing fix */
+.mat-mdc-dialog-container .mat-mdc-dialog-title + .mat-mdc-dialog-content {
+  padding-top: 5px !important;
+}
+

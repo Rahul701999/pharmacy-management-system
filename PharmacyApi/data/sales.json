@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "medicineId": 1,
+    "medicineName": "Aspirin 500mg",
+    "quantitySold": 10,
+    "unitPrice": 9.99,
+    "totalAmount": 99.90,
+    "saleDate": "2026-05-05T08:30:00Z"
+  },
+  {
+    "id": 2,
+    "medicineId": 3,
+    "medicineName": "Paracetamol 500mg",
+    "quantitySold": 25,
+    "unitPrice": 5.99,
+    "totalAmount": 149.75,
+    "saleDate": "2026-05-05T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "medicineId": 7,
+    "medicineName": "Allergy Relief Tablet",
+    "quantitySold": 5,
+    "unitPrice": 7.25,
+    "totalAmount": 36.25,
+    "saleDate": "2026-05-05T10:45:00Z"
+  },
+  {
+    "id": 4,
+    "medicineId": 8,
+    "medicineName": "Antacid Tablets",
+    "quantitySold": 15,
+    "unitPrice": 4.99,
+    "totalAmount": 74.85,
+    "saleDate": "2026-05-05T11:30:00Z"
+  },
+  {
+    "id": 5,
+    "medicineId": 9,
+    "medicineName": "Antibiotic Ointment",
+    "quantitySold": 8,
+    "unitPrice": 10.50,
+    "totalAmount": 84.00,
+    "saleDate": "2026-05-05T13:00:00Z"
+  },
+  {
+    "id": 6,
+    "medicineId": 1,
+    "medicineName": "Aspirin 500mg",
+    "quantitySold": 5,
+    "unitPrice": 9.99,
+    "totalAmount": 49.95,
+    "saleDate": "2026-05-06T08:00:00Z"
+  },
+  {
+    "id": 7,
+    "medicineId": 5,
+    "medicineName": "Vitamin D3 1000IU",
+    "quantitySold": 20,
+    "unitPrice": 8.99,
+    "totalAmount": 179.80,
+    "saleDate": "2026-05-06T09:30:00Z"
+  },
+  {
+    "id": 8,
+    "medicineId": 3,
+    "medicineName": "Paracetamol 500mg",
+    "quantitySold": 12,
+    "unitPrice": 5.99,
+    "totalAmount": 71.88,
+    "saleDate": "2026-05-06T14:15:00Z"
+  },
+  {
+    "id": 9,
+    "medicineId": 7,
+    "medicineName": "Allergy Relief Tablet",
+    "quantitySold": 8,
+    "unitPrice": 7.25,
+    "totalAmount": 58.00,
+    "saleDate": "2026-05-06T15:45:00Z"
+  },
+  {
+    "id": 10,
+    "medicineId": 1,
+    "medicineName": "Aspirin 500mg",
+    "quantitySold": 3,
+    "unitPrice": 9.99,
+    "totalAmount": 29.97,
+    "saleDate": "2026-05-07T08:20:00Z"
+  }
+]

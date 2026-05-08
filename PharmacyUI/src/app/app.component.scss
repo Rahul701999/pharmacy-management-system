@@ -1,0 +1,72 @@
+.app-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+button[mat-button],
+button[mat-raised-button] {
+  margin-left: 12px;
+
+  mat-icon {
+    margin-right: 6px;
+  }
+}
+
+button[routerLinkActive="active"] {
+  text-decoration: underline;
+  text-decoration-color: white;
+  text-underline-offset: 4px;
+}
+
+.add-btn {
+  margin-left: 16px !important;
+}
+
+.main-content {
+  min-height: calc(100vh - 64px);
+  background-color: #fafafa;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .app-title {
+    width: 100%;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  button[mat-button],
+  button[mat-raised-button] {
+    margin: 4px;
+    font-size: 12px;
+  }
+
+  .main-content {
+    min-height: calc(100vh - 120px);
+  }
+}

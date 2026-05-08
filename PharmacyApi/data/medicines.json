@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "fullName": "Aspirin 500mg",
+    "brand": "Bayer",
+    "notes": "Pain reliever and fever reducer",
+    "expiryDate": "2026-05-25",
+    "quantity": 150,
+    "price": 9.99,
+    "createdAt": "2024-05-07T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "fullName": "Ibuprofen 400mg",
+    "brand": "Pfizer",
+    "notes": "Anti-inflammatory pain reliever",
+    "expiryDate": "2026-05-15",
+    "quantity": 8,
+    "price": 12.50,
+    "createdAt": "2024-05-07T10:15:00Z"
+  },
+  {
+    "id": 3,
+    "fullName": "Paracetamol 500mg",
+    "brand": "GlaxoSmithKline",
+    "notes": "Acetaminophen for fever and pain",
+    "expiryDate": "2026-08-15",
+    "quantity": 200,
+    "price": 5.99,
+    "createdAt": "2024-05-07T10:30:00Z"
+  },
+  {
+    "id": 4,
+    "fullName": "Amoxicillin 500mg",
+    "brand": "Novartis",
+    "notes": "Antibiotic for bacterial infections",
+    "expiryDate": "2026-05-20",
+    "quantity": 5,
+    "price": 15.75,
+    "createdAt": "2024-05-07T10:45:00Z"
+  },
+  {
+    "id": 5,
+    "fullName": "Vitamin D3 1000IU",
+    "brand": "Nature's Way",
+    "notes": "Vitamin D supplement for bone health",
+    "expiryDate": "2027-05-07",
+    "quantity": 300,
+    "price": 8.99,
+    "createdAt": "2024-05-07T11:00:00Z"
+  },
+  {
+    "id": 6,
+    "fullName": "Cough Syrup",
+    "brand": "Robitussin",
+    "notes": "Expectorant for wet cough",
+    "expiryDate": "2026-05-22",
+    "quantity": 3,
+    "price": 6.50,
+    "createdAt": "2024-05-07T11:15:00Z"
+  },
+  {
+    "id": 7,
+    "fullName": "Allergy Relief Tablet",
+    "brand": "Johnson & Johnson",
+    "notes": "Non-drowsy antihistamine",
+    "expiryDate": "2025-11-30",
+    "quantity": 75,
+    "price": 7.25,
+    "createdAt": "2024-05-07T11:30:00Z"
+  },
+  {
+    "id": 8,
+    "fullName": "Antacid Tablets",
+    "brand": "Tums",
+    "notes": "Relief from heartburn and indigestion",
+    "expiryDate": "2026-09-15",
+    "quantity": 120,
+    "price": 4.99,
+    "createdAt": "2024-05-07T11:45:00Z"
+  },
+  {
+    "id": 9,
+    "fullName": "Antibiotic Ointment",
+    "brand": "Neosporin",
+    "notes": "First aid antibiotic for minor cuts",
+    "expiryDate": "2026-05-18",
+    "quantity": 9,
+    "price": 10.50,
+    "createdAt": "2024-05-07T12:00:00Z"
+  },
+  {
+    "id": 10,
+    "fullName": "Insulin Injection 100units/ml",
+    "brand": "Novo Nordisk",
+    "notes": "For diabetes management",
+    "expiryDate": "2026-05-30",
+    "quantity": 2,
+    "price": 45.00,
+    "createdAt": "2024-05-07T12:15:00Z"
+  },
+  {
+    "id": 11,
+    "fullName": "Omeprazole 20mg",
+    "brand": "AstraZeneca",
+    "notes": "Proton pump inhibitor for acid reflux",
+    "expiryDate": "2026-06-10",
+    "quantity": 45,
+    "price": 18.99,
+    "createdAt": "2024-05-07T12:30:00Z"
+  },
+  {
+    "id": 12,
+    "fullName": "Metformin 500mg",
+    "brand": "Merck",
+    "notes": "Oral diabetes medication",
+    "expiryDate": "2026-07-20",
+    "quantity": 90,
+    "price": 12.99,
+    "createdAt": "2024-05-07T12:45:00Z"
+  },
+  {
+    "id": 13,
+    "fullName": "Lisinopril 10mg",
+    "brand": "Lupin",
+    "notes": "ACE inhibitor for hypertension",
+    "expiryDate": "2026-05-28",
+    "quantity": 60,
+    "price": 14.50,
+    "createdAt": "2024-05-07T13:00:00Z"
+  },
+  {
+    "id": 14,
+    "fullName": "Atorvastatin 20mg",
+    "brand": "Pfizer",
+    "notes": "Statin for cholesterol management",
+    "expiryDate": "2026-08-05",
+    "quantity": 30,
+    "price": 22.99,
+    "createdAt": "2024-05-07T13:15:00Z"
+  },
+  {
+    "id": 15,
+    "fullName": "Prednisone 5mg",
+    "brand": "Roxane",
+    "notes": "Corticosteroid for inflammation",
+    "expiryDate": "2026-05-12",
+    "quantity": 25,
+    "price": 8.75,
+    "createdAt": "2024-05-07T13:30:00Z"
+  },
+  {
+    "id": 16,
+    "fullName": "Warfarin 5mg",
+    "brand": "Bristol Myers Squibb",
+    "notes": "Anticoagulant for blood clot prevention",
+    "expiryDate": "2026-09-30",
+    "quantity": 100,
+    "price": 16.99,
+    "createdAt": "2024-05-07T13:45:00Z"
+  },
+  {
+    "id": 17,
+    "fullName": "Furosemide 40mg",
+    "brand": "Sanofi",
+    "notes": "Diuretic for fluid retention",
+    "expiryDate": "2026-06-25",
+    "quantity": 40,
+    "price": 9.99,
+    "createdAt": "2024-05-07T14:00:00Z"
+  },
+  {
+    "id": 18,
+    "fullName": "Albuterol Inhaler",
+    "brand": "GlaxoSmithKline",
+    "notes": "Bronchodilator for asthma",
+    "expiryDate": "2026-05-16",
+    "quantity": 12,
+    "price": 35.99,
+    "createdAt": "2024-05-07T14:15:00Z"
+  },
+  {
+    "id": 19,
+    "fullName": "Hydrochlorothiazide 25mg",
+    "brand": "Teva",
+    "notes": "Diuretic for hypertension",
+    "expiryDate": "2026-07-15",
+    "quantity": 50,
+    "price": 7.99,
+    "createdAt": "2024-05-07T14:30:00Z"
+  },
+  {
+    "id": 20,
+    "fullName": "Gabapentin 300mg",
+    "brand": "Pfizer",
+    "notes": "Anticonvulsant for nerve pain",
+    "expiryDate": "2026-08-20",
+    "quantity": 80,
+    "price": 19.99,
+    "createdAt": "2024-05-07T14:45:00Z"
+  },
+  {
+    "id": 21,
+    "fullName": "Sertraline 50mg",
+    "brand": "Pfizer",
+    "notes": "SSRI antidepressant",
+    "expiryDate": "2026-05-19",
+    "quantity": 35,
+    "price": 24.99,
+    "createdAt": "2024-05-07T15:00:00Z"
+  },
+  {
+    "id": 22,
+    "fullName": "Ciprofloxacin 500mg",
+    "brand": "Bayer",
+    "notes": "Antibiotic for urinary tract infections",
+    "expiryDate": "2026-06-30",
+    "quantity": 20,
+    "price": 28.99,
+    "createdAt": "2024-05-07T15:15:00Z"
+  },
+  {
+    "id": 23,
+    "fullName": "Doxycycline 100mg",
+    "brand": "Sun Pharma",
+    "notes": "Tetracycline antibiotic",
+    "expiryDate": "2026-05-14",
+    "quantity": 15,
+    "price": 21.99,
+    "createdAt": "2024-05-07T15:30:00Z"
+  },
+  {
+    "id": 24,
+    "fullName": "Fluoxetine 20mg",
+    "brand": "Eli Lilly",
+    "notes": "SSRI antidepressant",
+    "expiryDate": "2026-09-10",
+    "quantity": 55,
+    "price": 17.99,
+    "createdAt": "2024-05-07T15:45:00Z"
+  },
+  {
+    "id": 25,
+    "fullName": "Clonazepam 1mg",
+    "brand": "Roche",
+    "notes": "Benzodiazepine for anxiety",
+    "expiryDate": "2026-07-05",
+    "quantity": 28,
+    "price": 13.99,
+    "createdAt": "2024-05-07T16:00:00Z"
+  },
+  {
+    "id": 26,
+    "fullName": "Pantoprazole 40mg",
+    "brand": "Takeda",
+    "notes": "Proton pump inhibitor",
+    "expiryDate": "2026-05-26",
+    "quantity": 42,
+    "price": 16.99,
+    "createdAt": "2024-05-07T16:15:00Z"
+  },
+  {
+    "id": 27,
+    "fullName": "Levothyroxine 50mcg",
+    "brand": "AbbVie",
+    "notes": "Thyroid hormone replacement",
+    "expiryDate": "2026-08-30",
+    "quantity": 90,
+    "price": 11.99,
+    "createdAt": "2024-05-07T16:30:00Z"
+  },
+  {
+    "id": 28,
+    "fullName": "Amlodipine 5mg",
+    "brand": "Pfizer",
+    "notes": "Calcium channel blocker",
+    "expiryDate": "2026-06-15",
+    "quantity": 65,
+    "price": 8.99,
+    "createdAt": "2024-05-07T16:45:00Z"
+  },
+  {
+    "id": 29,
+    "fullName": "Montelukast 10mg",
+    "brand": "Merck",
+    "notes": "Leukotriene receptor antagonist",
+    "expiryDate": "2026-05-21",
+    "quantity": 38,
+    "price": 23.99,
+    "createdAt": "2024-05-07T17:00:00Z"
+  },
+  {
+    "id": 30,
+    "fullName": "Ranitidine 150mg",
+    "brand": "Sanofi",
+    "notes": "H2 blocker for acid reflux",
+    "expiryDate": "2026-07-25",
+    "quantity": 70,
+    "price": 6.99,
+    "createdAt": "2024-05-07T17:15:00Z"
+  },
+  {
+    "id": 31,
+    "fullName": "Simvastatin 20mg",
+    "brand": "Merck",
+    "notes": "Statin for cholesterol",
+    "expiryDate": "2026-05-17",
+    "quantity": 48,
+    "price": 15.99,
+    "createdAt": "2024-05-07T17:30:00Z"
+  },
+  {
+    "id": 32,
+    "fullName": "Trazodone 50mg",
+    "brand": "Teva",
+    "notes": "Antidepressant for sleep",
+    "expiryDate": "2026-08-12",
+    "quantity": 22,
+    "price": 12.99,
+    "createdAt": "2024-05-07T17:45:00Z"
+  },
+  {
+    "id": 33,
+    "fullName": "Bupropion 150mg",
+    "brand": "GlaxoSmithKline",
+    "notes": "Antidepressant and smoking cessation",
+    "expiryDate": "2026-06-20",
+    "quantity": 33,
+    "price": 26.99,
+    "createdAt": "2024-05-07T18:00:00Z"
+  },
+  {
+    "id": 34,
+    "fullName": "Lorazepam 1mg",
+    "brand": "Wyeth",
+    "notes": "Benzodiazepine for anxiety",
+    "expiryDate": "2026-05-23",
+    "quantity": 18,
+    "price": 11.99,
+    "createdAt": "2024-05-07T18:15:00Z"
+  },
+  {
+    "id": 35,
+    "fullName": "Carvedilol 6.25mg",
+    "brand": "Roche",
+    "notes": "Beta blocker for heart conditions",
+    "expiryDate": "2026-09-05",
+    "quantity": 56,
+    "price": 19.99,
+    "createdAt": "2024-05-07T18:30:00Z"
+  },
+  {
+    "id": 36,
+    "fullName": "Spironolactone 25mg",
+    "brand": "Pfizer",
+    "notes": "Diuretic and aldosterone antagonist",
+    "expiryDate": "2026-07-30",
+    "quantity": 27,
+    "price": 14.99,
+    "createdAt": "2024-05-07T18:45:00Z"
+  },
+  {
+    "id": 37,
+    "fullName": "Melatonin 3mg",
+    "brand": "Nature Made",
+    "notes": "Sleep aid supplement",
+    "expiryDate": "2026-05-29",
+    "quantity": 85,
+    "price": 7.99,
+    "createdAt": "2024-05-07T19:00:00Z"
+  },
+  {
+    "id": 38,
+    "fullName": "Propranolol 40mg",
+    "brand": "AstraZeneca",
+    "notes": "Beta blocker for hypertension",
+    "expiryDate": "2026-08-25",
+    "quantity": 44,
+    "price": 9.99,
+    "createdAt": "2024-05-07T19:15:00Z"
+  },
+  {
+    "id": 39,
+    "fullName": "Escitalopram 10mg",
+    "brand": "Forest Laboratories",
+    "notes": "SSRI antidepressant",
+    "expiryDate": "2026-06-05",
+    "quantity": 31,
+    "price": 21.99,
+    "createdAt": "2024-05-07T19:30:00Z"
+  },
+  {
+    "id": 40,
+    "fullName": "Diazepam 5mg",
+    "brand": "Roche",
+    "notes": "Benzodiazepine for anxiety",
+    "expiryDate": "2026-05-13",
+    "quantity": 16,
+    "price": 10.99,
+    "createdAt": "2024-05-07T19:45:00Z"
+  },
+  {
+    "id": 41,
+    "fullName": "Losartan 50mg",
+    "brand": "Merck",
+    "notes": "ARB for hypertension",
+    "expiryDate": "2026-07-10",
+    "quantity": 52,
+    "price": 13.99,
+    "createdAt": "2024-05-07T20:00:00Z"
+  },
+  {
+    "id": 42,
+    "fullName": "Cetirizine 10mg",
+    "brand": "Johnson & Johnson",
+    "notes": "Antihistamine for allergies",
+    "expiryDate": "2026-09-20",
+    "quantity": 78,
+    "price": 8.99,
+    "createdAt": "2024-05-07T20:15:00Z"
+  },
+  {
+    "id": 43,
+    "fullName": "Naproxen 500mg",
+    "brand": "Bayer",
+    "notes": "NSAID for pain and inflammation",
+    "expiryDate": "2026-05-24",
+    "quantity": 37,
+    "price": 11.99,
+    "createdAt": "2024-05-07T20:30:00Z"
+  },
+  {
+    "id": 44,
+    "fullName": "Tramadol 50mg",
+    "brand": "Janssen",
+    "notes": "Opioid analgesic",
+    "expiryDate": "2026-08-08",
+    "quantity": 29,
+    "price": 18.99,
+    "createdAt": "2024-05-07T20:45:00Z"
+  },
+  {
+    "id": 45,
+    "fullName": "Venlafaxine 75mg",
+    "brand": "Pfizer",
+    "notes": "SNRI antidepressant",
+    "expiryDate": "2026-06-28",
+    "quantity": 41,
+    "price": 25.99,
+    "createdAt": "2024-05-07T21:00:00Z"
+  },
+  {
+    "id": 46,
+    "fullName": "Risperidone 1mg",
+    "brand": "Janssen",
+    "notes": "Antipsychotic medication",
+    "expiryDate": "2026-05-27",
+    "quantity": 24,
+    "price": 32.99,
+    "createdAt": "2024-05-07T21:15:00Z"
+  },
+  {
+    "id": 47,
+    "fullName": "Quetiapine 25mg",
+    "brand": "AstraZeneca",
+    "notes": "Atypical antipsychotic",
+    "expiryDate": "2026-07-18",
+    "quantity": 19,
+    "price": 29.99,
+    "createdAt": "2024-05-07T21:30:00Z"
+  },
+  {
+    "id": 48,
+    "fullName": "Lamotrigine 100mg",
+    "brand": "GlaxoSmithKline",
+    "notes": "Anticonvulsant for bipolar disorder",
+    "expiryDate": "2026-09-25",
+    "quantity": 36,
+    "price": 27.99,
+    "createdAt": "2024-05-07T21:45:00Z"
+  },
+  {
+    "id": 49,
+    "fullName": "Topiramate 50mg",
+    "brand": "Janssen",
+    "notes": "Anticonvulsant for migraines",
+    "expiryDate": "2026-06-12",
+    "quantity": 47,
+    "price": 22.99,
+    "createdAt": "2024-05-07T22:00:00Z"
+  },
+  {
+    "id": 50,
+    "fullName": "Valproic Acid 250mg",
+    "brand": "Abbott",
+    "notes": "Anticonvulsant for seizures",
+    "expiryDate": "2026-08-03",
+    "quantity": 53,
+    "price": 16.99,
+    "createdAt": "2024-05-07T22:15:00Z"
+  }
+]
